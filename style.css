@@ -12,3 +12,8 @@ p {
   font-family: Arial, sans-serif;
   line-height: 1.5;
 }
+
+.highlight {
+  background-color: #fff3b0;
+  font-weight: bold;
+}
